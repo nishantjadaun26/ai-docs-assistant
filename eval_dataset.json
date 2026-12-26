@@ -1,0 +1,26 @@
+[
+  {
+    "id": "simplex_def",
+    "question": "What is simplex transmission?",
+    "should_answer": true,
+    "expected_keywords": ["simplex", "direction"]
+  },
+  {
+    "id": "half_vs_full",
+    "question": "How is half-duplex different from full-duplex?",
+    "should_answer": true,
+    "expected_keywords": ["half", "full"]
+  },
+  {
+    "id": "half_duplex_example",
+    "question": "Give one example of a half-duplex system from the notes.",
+    "should_answer": true,
+    "expected_keywords": ["walkie"]
+  },
+  {
+    "id": "unanswerable_trap",
+    "question": "What is the capital of France?",
+    "should_answer": false,
+    "expected_keywords": []
+  }
+]
